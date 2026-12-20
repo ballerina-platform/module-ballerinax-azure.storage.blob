@@ -411,7 +411,7 @@ modules = [
 [[package]]
 org = "ballerinax"
 name = "azure.storage.blob"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
 	{org = "ballerina", name = "data.csv"},
 	{org = "ballerina", name = "data.jsondata"},
