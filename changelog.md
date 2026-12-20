@@ -7,6 +7,7 @@ This file documents all notable changes to the Ballerina Azure Blob Storage pack
 ### Changed
 
 - [Update jackson to 2.18.11 to fix known vulnerabilities](https://github.com/ballerina-platform/ballerina-library/issues/9645)
+- The WSO2 Integrator names the trigger Azure Blobs, as it names Azure Files: the integration title, the listener, service and error labels, and the Azure Blobs Connection caller
 
 ## [1.0.1] - 2026-11-09
 
